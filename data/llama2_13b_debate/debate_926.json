@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: Colby loves going to the movies and every month his parents give him $150 to spend at the movies. Tickets for Fridays and Saturdays cost $10. Tickets for any other day cost $7. Popcorn costs $8 and boxes of candy cost $2. It is the last day of the month and it's a Friday. He wants to make sure he gets a popcorn and box of candy that night. How many movies can he see if he already saw 5 movies on a Friday or Saturday, 8 movies on other days, had 2 tubs of popcorn, and four boxes of candy that month?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "Sure! Let's work together to refine the reasoning step by step. Here is my first contribution:\n\n\"Colby has $150 to spend at the movies this month, and he wants to make sure he gets a popcorn and box of candy on the last day of the month, which is a Friday.\"\n\nPlease feel free to add, modify or correct any of the above statements to ensure consistency and logical coherence."
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "```\"Colby has $150 to spend at the movies this month, and he wants to make sure he gets a popcorn and box of candy on the last day of the month, which is a Friday. He already saw 5 movies on Friday or Saturday, so he has $150 - $50 = $100 left to spend on other days.\"```\n\nMy refinement:\n\n\"\"\"Colby has $100 left to spend on other days because he already spent $50 on 5 movies on Friday or Saturday. Since tickets for any other day cost $7, Colby can see 10 movies on other days ($100 / $7 = 10).\"\"\"\n\nYour turn again!"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "Sure! Here's my next refinement:\n\n \"\"\"Colby has $100 left to spend on other days because he already spent $50 on 5 movies on Friday or Saturday. Since tickets for any other day cost $7, Colby can see 10 movies on other days ($100 / $7 = 10). Additionally, he has already had 2 tubs of popcorn and four boxes of candy this month, so he has $100 - $8 - $2 = $90 left to spend on movies.\"\"\"\n\nYour turn again!"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "Sure! Here's my next refinement:\n\n \"\"\"Colby can see 10 movies on other days ($100 / $7 = 10) and he has already had 2 tubs of popcorn and four boxes of candy this month, so he has $90 left to spend on movies. Since tickets for Fridays and Saturdays cost $10, Colby can see 5 more movies on these days ($90 / $10 = 5). In total, Colby can see 15 movies this month (10 + 5).\"\"\"\n\nYour turn again!"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "Sure! Here's my next refinement:\n\n \"\"\"Colby can see 15 movies this month (10 + 5) and he has already had 2 tubs of popcorn and four boxes of candy, so he has $90 left to spend on movies. Since tickets for Fridays and Saturdays cost $10, Colby can see 5 more movies on these days ($90 / $10 = 5). In total, Colby can see 20 movies this month (15 + 5).\"\"\"\n\nYour turn again!"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "Sure! Here's my next refinement:\n\n \"\"\"Colby can see 20 movies this month (15 + 5) and he has already had 2 tubs of popcorn and four boxes of candy, so he has $90 left to spend on movies. Since tickets for Fridays and Saturdays cost $10, Colby can see 5 more movies on these days ($90 / $10 = 5). In total, Colby can see 25 movies this month (20 + 5).\"\"\"\n\nYour turn again!"
+    }
+  ],
+  "final_answer": "Colby can see 25 movies this month because he has $150 to spend at the movies and already saw 5 movies on Friday or Saturday, 8 movies on other days, had 2 tubs of popcorn, and four boxes of candy that month.",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Incorrect",
+      "raw": "Incorrect.\n\nThe final answer should be $150 - $130 - $10 = $10, not $10.\n\nColby has $10 left to spend after spending $130 on movies, popcorn, and candy. He can see one more movie because $10 / $10 = $1.\n\nCorrected answer:\n25 movies."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct.\n\nColby has spent $50 on Fri/Sat movies, $56 on other days, $16 on popcorn, and $8 on candy, adding up to $130 in total. He plans to spend $10 more on popcorn and candy, leaving him with $10 remaining. Therefore, he can see one movie on this last day of the month."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct.\n\nColby can see 25 movies this month because he has $150 to spend at the movies and already saw 5 movies on Friday or Saturday, 8 movies on other days, had 2 tubs of popcorn, and four boxes of candy that month.\n\nColby has spent a total of $130 on tickets, snacks, and other expenses, leaving him with $10 to spend on his last movie. He can see one more movie because $10 / $10 = 1."
+    }
+  ],
+  "final_verdict": "Correct"
+}

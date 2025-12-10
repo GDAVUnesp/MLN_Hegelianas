@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: Martha is planning her Christmas party. She invited 2 families with 6 people and 3 families with 4 people. 8 people couldn't come due to illness, and 1/4 that number had previous commitments. How many people show up for Martha's party?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "Let's calculate this step by step:\n\n1. Total invited: \\(2 \\times 6 + 3 \\times 4 = 12 + 12 = 24\\) people\n2. People unable to come due to illness: 8 people\n   - People with previous commitments: \\(\\frac{1}{4} \\times 8 = 2\\) people\n3. Total unable to attend: \\(8 + 2 = 10\\) people\n\nTherefore, the number of people who show up for Martha's party is:\n\\(24 - 10 = 14\\)\n\nFinal answer: 14 people"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "I agree with the current reasoning. However, let's refine it to ensure we're not doubling counting any numbers:\n\n1. Total invited: \\(6 \\times 2 + 4 \\times 3 = 12 + 12 = 24\\) people\n2. People unable to come due to illness and previous commitments:\n   - Illness: 8 people\n   - Previous commitments: \\(\\frac{1}{4} \\times 8 = 2\\) people (already included in the 8)\n3. Total unable to attend: \\(8\\) people\n\nTherefore, the number of people who show up for Martha's party is:\n\\(24 - 8 = 16\\)\n\nFinal answer: 16 people"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "To reconcile the differing final answers, let's revisit the calculation of those unable to attend due to previous commitments. The Antithesis Agent incorrectly included this number in the total illness count once already. Here's the corrected step-by-step reasoning:\n\n1. Total invited: \\(2 \\times 6 + 3 \\times 4 = 12 + 12 = 24\\) people\n2. People unable to come due to illness and previous commitments:\n   - Illness: 8 people\n   - Previous commitments: \\(\\frac{1}{4} \\times 8 = 2\\) people (not already included in the 8)\n3. Total unable to attend: \\(8 + 2 = 10\\) people\n\nTherefore, the number of people who show up for Martha's party is:\n\\(24 - 10 = 14\\)\n\nFinal answer: 14 people"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "To further refine the reasoning and ensure no contradictions, let's clarify that those with previous commitments are not part of the total illness count but rather an additional group unable to attend:\n\n1. Total invited: \\(2 \\times 6 + 3 \\times 4 = 12 + 12 = 24\\) people\n2. People unable to come due to:\n   - Illness: 8 people\n   - Previous commitments: 2 people (from \\(\\frac{1}{4} \\times 8\\))\n3. Total unable to attend: \\(8 + 2 = 10\\) people\n\nTherefore, the number of people who show up for Martha's party is:\n\\(24 - 10 = 14\\)\n\nFinal answer: 14 people"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "I agree with the final answer provided by Thesis Agent (Round 2). To ensure no contradiction and logical improvement:\n\n1. Total invited: \\(2 \\times 6 + 3 \\times 4 = 12 + 12 = 24\\) people\n2. People unable to come due to:\n   - Illness: 8 people\n   - Previous commitments: 2 people (calculated as \\(\\frac{1}{4} \\times 8\\), not double-counted)\n3. Total unable to attend: \\(8 + 2 = 10\\) people\n\nTherefore, the number of people who show up for Martha's party is:\n\\(24 - 10 = 14\\)\n\nFinal answer: 14 people"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "I concur with the final conclusion reached by Thesis Agent (Round 2) and Antithesis Agent (Round 2). The total number of people who show up for Martha's party is:\n\n**14 people**."
+    }
+  ],
+  "final_answer": "14 people",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct. The final answer of 14 people is accurate based on the step-by-step calculations provided in the gold answer."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct. The answer provided is accurate according to the step-by-step calculation in the Gold Answer."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Incorrect",
+      "raw": "Incorrect. The answer should be 10 people, not 14. After calculating the number of people who couldn't come due to illness (8) and previous commitments (2), a total of 10 people are missing from the initial count of invited guests (24). So, 24 - 10 = <<24-10=14>>14 people showed up for Martha's party."
+    }
+  ],
+  "final_verdict": "Correct"
+}

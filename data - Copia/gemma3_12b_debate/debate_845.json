@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: There are 20 students in Miss Susan's class. 5 of them are good at math only, 8 of them perform well in English only, and the rest are good at both math and English. How many are good at math?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "1. **Find the number of students good at both subjects:** Total students - (Math only + English only) = 20 - (5 + 8) = 20 - 13 = 7.\n2. **Find the number of students good at math:** Math only + Both = 5 + 7 = 12.\n\n12"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "The reasoning is sound and clearly presented. It correctly identifies the number of students good at both subjects and then uses that information to calculate the total number of students good at math. No refinement is needed.\n\n12"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "12"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "The reasoning is excellent and already very clear. There's no contradiction or logical flaw. The steps are well-defined and lead directly to the correct answer. No refinement is necessary.\n\n12"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "The reasoning is sound and arrives at the correct answer. However, it can be slightly more concise. The explanation is a little verbose for what is essentially a straightforward calculation.\n\n12"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "12"
+    }
+  ],
+  "final_answer": "12",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe solution correctly identifies that the students good at math are those good at math only plus those good at both. 20 (total students) - 8 (only English) = 12."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe solution correctly calculates the number of students good at math by subtracting those only good at English from the total number of students."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe explanation and final answer are accurate and logically derived from the given information."
+    }
+  ],
+  "final_verdict": "Correct"
+}

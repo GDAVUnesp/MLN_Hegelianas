@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: Jason has a phone plan of 1000 minutes per month. Every day he has a 15-minute call with his boss, and he's had 300 extra minutes of call this month to other people. How many minutes does Jason have left if this month has 30 days?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "1. Calculate the total minutes spent calling the boss: 15 minutes/day * 30 days = 450 minutes.\n2. Calculate the total minutes used: 450 minutes (boss) + 300 minutes (others) = 750 minutes.\n3. Calculate the remaining minutes: 1000 minutes (plan) - 750 minutes (used) = 250 minutes.\n\n250"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "The reasoning is sound and the steps are clear. The final answer is accurate. No refinement needed.\n\n250"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "250"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "The reasoning is already clear, concise, and accurate. No contradictions exist. The steps logically build upon each other to arrive at the correct solution. Therefore, no refinement is needed.\n\n250"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "250"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "250"
+    }
+  ],
+  "final_answer": "250",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct\nThe answer matches the gold answer and the steps are logically sound."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct. The solution correctly calculates the total boss call time, subtracts it from the total plan minutes, and then subtracts the extra minutes, arriving at the final answer of 250."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct. The answer correctly calculates the total minutes spent with the boss, subtracts the boss's minutes and the extra minutes, and arrives at the final remaining minutes."
+    }
+  ],
+  "final_verdict": "Correct"
+}

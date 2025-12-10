@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: Jill gets paid $20 per hour to teach and $30 to be a cheerleading coach. If she works 50 weeks a year, 35 hours a week as a teacher and 15 hours a week as a coach, what's her annual salary?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "First, calculate Jill's weekly earnings from teaching: $20/hour * 35 hours/week = $700/week.\nNext, calculate her weekly earnings as a cheerleading coach: $30/hour * 15 hours/week = $450/week.\nAdd these together to find her total weekly earnings: $700 + $450 = $1150/week.\nFinally, multiply her weekly earnings by the number of weeks she works in a year to find her annual salary: $1150/week * 50 weeks/year = $57,500."
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "To refine the reasoning, we should consider that Jill's total hours worked per week (35 as a teacher + 15 as a coach) add up to 50 hours. However, she is only paid for 45 hours of work each week ($20/hour * 50 hours = $1000). Therefore, her actual weekly earnings are:\n\n$700 (from teaching) + $300 (from coaching at $20/hour rate for the extra 5 hours) = $1000/week.\n\nHer annual salary would then be:\n\n$1000/week * 50 weeks/year = $50,000."
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "To resolve this, we should calculate Jill's earnings based on her actual working hours. Since she works 50 hours a week but is paid for only 45 hours, we'll use the rate of $20 per hour for all her work hours to avoid confusion.\n\nWeekly earnings: $20/hour * 50 hours/week = $1000/week\nAnnual salary: $1000/week * 50 weeks/year = $50,000\n\nSo, Jill's annual salary is **$50,000**."
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "I agree with the Synthesis Agent's approach. To ensure consistency and avoid confusion, we should indeed use a single hourly rate for all hours worked. However, I'd like to point out that Jill actually works 35 hours as a teacher at $20/hour and 15 hours as a coach at $30/hour. The calculation should reflect these actual rates:\n\nWeekly earnings:\n- Teaching: $20/hour * 35 hours/week = $700\n- Coaching (for the first 15 hours): $30/hour * 15 hours/week = $450\n\nSince she works an additional 10 hours as a coach at her teaching rate ($20/hour), we should add:\n- Additional coaching: $20/hour * 10 hours/week = $200\n\nTotal weekly earnings:\n$700 (teaching) + $450 (coaching for first 15 hours) + $200 (additional coaching at teaching rate) = $1350/week\n\nAnnual salary:\n$1350/week * 50 weeks/year = **$67,500**\n\nSo, Jill's annual salary is approximately **$67,500**."
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "After reviewing the previous reasoning, I'd like to suggest a refinement that combines the best aspects of both approaches. Here's my suggestion:\n\nFirst, we calculate Jill's earnings based on her actual working hours and the rates specific to each job:\n\n1. Teaching: $20/hour * 35 hours/week = $700/week\n2. Coaching (first 15 hours): $30/hour * 15 hours/week = $450/week\n3. Additional coaching at teaching rate: ($20/hour * 10 hours/week) + ($30/hour - $20/hour) * 10 hours/week = $200 + $300 = $500/week\n\nNow, add these together to find her total weekly earnings:\n$700 (teaching) + $450 (coaching for first 15 hours) + $500 (additional coaching at teaching rate) = **$1650/week**\n\nFinally, multiply her weekly earnings by the number of weeks she works in a year to find her annual salary:\n**$1650/week * 50 weeks/year = $82,500**\n\nSo, Jill's annual salary is approximately **$82,500**. This approach considers both her actual working hours and the specific hourly rates for each job."
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "Final number: **$82,500**"
+    }
+  ],
+  "final_answer": "Jill's annual salary is approximately $82,500.",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Incorrect",
+      "raw": "\"Incorrect\"\n\nJill's annual salary is calculated incorrectly. The total amount she makes per week as a teacher and coach is $1150/week, but when multiplied by the number of weeks worked in a year (50), it should be $57,500, not $82,500 as stated in the answer provided."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Incorrect",
+      "raw": "Incorrect. The final answer should be approximately $82,500."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Incorrect",
+      "raw": "Incorrect. The calculation for the annual salary is incorrect. It should be: $1150/week * 52 weeks/year = $60,200"
+    }
+  ],
+  "final_verdict": "Incorrect"
+}

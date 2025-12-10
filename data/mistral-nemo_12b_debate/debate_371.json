@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: A shoe store was having a weekend sale on a brand of popular tennis shoes. On Friday the store sold 14 pairs of tennis shoes. The next day they sold double that number of shoes. On the last day of the sale they sold one-half the amount that they did the day before, but six people returned their pairs because they didn't fit. How many tennis shoes were sold by the end of the sale?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "On Friday, 14 pairs were sold.\n\nOn Saturday, double the number from Friday was sold, so 14 * 2 = 28 pairs were sold.\n\nOn Sunday, half the amount of Saturday was sold, so 28 / 2 = 14 pairs were sold before returns.\n\nHowever, 6 people returned their shoes, which means 6 pairs were subtracted from the total. So the final number of pairs sold is 14 - 6 = 8 pairs on Sunday.\n\nAdding up all three days gives us a total of 14 + 28 + 8 = 50 pairs of tennis shoes sold by the end of the sale.\n\nFinal answer: 50 pairs."
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "To refine this reasoning, let's calculate the total number of pairs sold each day and then subtract the returns. Here are the steps:\n\n1. **Friday**: 14 pairs sold.\n2. **Saturday**: Double Friday's sales, so 14 * 2 = 28 pairs sold.\n3. **Sunday**: Half Saturday's sales before returns, so (28 / 2) = 14 pairs sold initially.\n\nNow, we need to account for the returns:\n\n- Six people returned their shoes on Sunday, which means 6 pairs were subtracted from the total sold on that day. So, instead of 14 pairs sold on Sunday, it's now 14 - 6 = 8 pairs.\n\nFinally, let's add up all three days to find the total number of pairs sold:\n\nTotal sold = Friday + Saturday + Sunday after returns\n= 14 + 28 + 8\n= 50 pairs\n\nSo, the final answer remains **50 pairs**. The reasoning is logically consistent with the given information."
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "The Antithesis Agent's reasoning is already coherent and consistent. Here's a concise step-by-step breakdown:\n\n- Friday: 14 pairs sold.\n- Saturday: Double of Friday, so 28 pairs sold.\n- Sunday (before returns): Half of Saturday, so 14 pairs initially sold.\n- Sunday (after returns): After subtracting the returned shoes, 14 - 6 = 8 pairs were actually sold.\n\nTotal pairs sold over the weekend:\n14 (Friday) + 28 (Saturday) + 8 (Sunday after returns) = **50 pairs**.\n\nThe final number remains 50 pairs."
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "I agree with the synthesis agent's concise step-by-step breakdown. Here's a slight refinement to make it even more streamlined:\n\n- Friday: 14 pairs sold.\n- Saturday: Double of Friday, so \\(2 \\times 14 = 28\\) pairs sold.\n- Sunday (initial): Half of Saturday's sales, so \\(\\frac{1}{2} \\times 28 = 14\\) pairs initially sold.\n- Sunday (final): After subtracting the returned shoes, \\(14 - 6 = 8\\) pairs were actually sold.\n\nTotal pairs sold over the weekend:\n\\[14 + 28 + 8 = **50 pairs**.\\]"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "Final answer: 50 pairs."
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "I agree with the refined reasoning. Here's a simple mathematical representation to confirm:\n\nLet \\(S_f\\) be the number of shoes sold on Friday, \\(S_s\\) for Saturday, and \\(S_{su}\\) for Sunday before returns.\n\nGiven:\n\\(S_f = 14\\)\n\\(S_s = 2 \\times S_f = 28\\)\n\\(S_{su} = \\frac{1}{2} \\times S_s = 14\\)\n\nReturns on Sunday:\n\\(R = 6\\) pairs\n\nActual sales on Sunday (\\(S_{sd}\\)) after returns:\n\\(S_{sd} = S_{su} - R = 14 - 6 = 8\\)\n\nTotal shoes sold over the weekend (\\(T\\)):\n\\(T = S_f + S_s + S_{sd}\\)\n\\(T = 14 + 28 + 8\\)\n\\(T = **50**\\) pairs\n\nSo, the final number of tennis shoes sold by the end of the sale is indeed 50 pairs."
+    }
+  ],
+  "final_answer": "Final Answer: 50 pairs of tennis shoes were sold by the end of the sale.",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct. The final calculation matches the provided answer."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct. The final answer matches the calculation provided in the Gold Answer."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct. The answer correctly calculates the number of tennis shoes sold each day and handles the returns appropriately to arrive at the final number of 50 pairs sold by the end of the sale."
+    }
+  ],
+  "final_verdict": "Correct"
+}

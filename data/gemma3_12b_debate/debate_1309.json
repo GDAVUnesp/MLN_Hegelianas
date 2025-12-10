@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: The girls are trying to raise money for a carnival. Kim raises $320 more than Alexandra, who raises $430, and Maryam raises $400 more than Sarah, who raises $300. How much money, in dollars, did they all raise in total?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "1. **Alexandra's earnings:** $430\n2. **Kim's earnings:** $430 + $320 = $750\n3. **Sarah's earnings:** $300\n4. **Maryam's earnings:** $300 + $400 = $700\n5. **Total earnings:** $430 + $750 + $300 + $700 = $2180\n\n2180"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "The reasoning is logically sound and the calculations are correct. The steps are clearly laid out and easy to follow. No refinement is needed.\n\n2180"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "2180"
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "The reasoning is excellent and complete. No contradictions or areas for improvement exist. The steps are clear, the arithmetic is correct, and the final answer is accurate.\n\n2180"
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "The reasoning is already perfectly sound and clear. There's no need for refinement.\n\n2180"
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "2180"
+    }
+  ],
+  "final_answer": "2180",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Incorrect",
+      "raw": "Incorrect. The answer provided (2280) does not match the calculation. Kim raises $320 *more* than Alexandra, so Kim raises $430 + $320 = $750. Maryam raises $400 *more* than Sarah, so Maryam raises $300 + $400 = $700. The total amount is $750 + $430 + $700 + $300 = $2180. The provided calculation incorrectly sums 400 instead of 300."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Incorrect",
+      "raw": "Incorrect.\n\nThe calculation for Maryam's contribution is wrong. Maryam raises $400 *more* than Sarah, who raised $300, so Maryam raises $300 + $400 = $700. This changes the total sum. The provided answer of 2180 is also incorrect."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Incorrect",
+      "raw": "Incorrect.\n\nThe provided answer incorrectly adds 400 to Sarah’s amount instead of adding Maryam's increase to Sarah’s amount. The calculation of Maryam's total is wrong, leading to an incorrect final answer."
+    }
+  ],
+  "final_verdict": "Incorrect"
+}

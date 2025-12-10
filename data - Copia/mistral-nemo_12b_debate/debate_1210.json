@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: To kick off summer, Jolene is having a water balloon fight with her friends.  They fill up 10 packs of balloons that have 30 balloons per pack.  By the end of the afternoon, 12 balloons are left.  How many balloons did they throw?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "They started with 10 packs * 30 balloons/pack = <<10*30=300>>300 balloons.\nAfter the fight, there were 12 balloons left.\nSo, they threw 300 - 12 = <<300-12=288>>288 balloons."
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "To refine the reasoning, let's ensure we're considering all the relevant information and avoid any unnecessary steps:\n\n\"Thesis Agent (Round 2): They started with a total of 10 packs * 30 balloons/pack = <<10*30=300>>300 balloons.\nSince there were 12 balloons left at the end, they threw:\n300 - 12 = <<300-12=288>>288 balloons.\"\n\nFinal number: 288 balloons thrown."
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "\"Synthesis Agent (Round 3): To ensure our conclusion is accurate and logical, let's not forget to consider the initial condition mentioned in the question. Since they started with 10 packs of 30 balloons each, we must subtract the leftover balloons from this total:\n\nTotal balloons thrown = Total balloons at start - Leftover balloons\n= (10 packs * 30 balloons/pack) - 12\n= <<10*30=300>>300 - 12\n= <<300-12=288>>288\n\nTherefore, the final number of balloons thrown is indeed 288.\""
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "Synthesis Agent (Round 2): To further refine and simplify the reasoning:\n\n\"Total balloons thrown = Total balloons at start - Leftover balloons\n= (10 packs * 30 balloons/pack) - 12\n= <<10*30=300>>300 - 12\n= <<300-12=288>>288\n\nSo, they threw **288** balloons.\""
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "\"To avoid unnecessary calculations and improve readability, let's directly calculate the difference between the total number of balloons at the start and the leftover balloons:\n\nTotal balloons thrown = Total balloons at start - Leftover balloons\n= (10 packs * 30 balloons/pack) - 12\n= <<10*30-12=288>>288\n\nThus, they threw **288** balloons.\""
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "Final number: 288 balloons thrown."
+    }
+  ],
+  "final_answer": "The final number of balloons thrown is **288**.",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct. They started with 300 balloons and had 12 left, so they threw 288 balloons."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct. The calculation follows logically from the given information, and the final number of balloons thrown is indeed 288."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct. The answer provided is correct based on the calculations shown in the gold answer. They started with 300 balloons and threw away 288, leaving them with 12 balloons."
+    }
+  ],
+  "final_verdict": "Correct"
+}

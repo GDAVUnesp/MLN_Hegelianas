@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: Mary is an avid gardener. Yesterday, she received 18 new potted plants from her favorite plant nursery. She already has 2 potted plants on each of the 40 window ledges of her large country home. Feeling generous, she has decided that she will give 1 potted plant from each ledge to friends and family tomorrow. How many potted plants will Mary remain with?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "Mary initially had 2 * 40 = <<2*40=80>>80 plants on her window ledges.\nAfter receiving 18 new plants, she has a total of 80 + 18 = <<80+18=98>>98 plants.\nShe plans to give away one plant from each ledge, so she will keep one plant per ledge, resulting in 40 plants remaining with her."
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "Refining the reasoning:\n\n\"After receiving 18 new plants, she has a total of 80 + 18 = <<80+18=98>>98 plants.\nShe plans to give away one plant from each ledge, but she will keep two plants on each ledge because she already had two there initially. So, for the 40 ledges, she will keep 2 * 40 = <<2*40=80>>80 plants.\""
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "After receiving 18 new plants and considering she keeps one plant per ledge, Mary will remain with 40 plants."
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "Based on the synthesis so far, the final number of potted plants Mary will remain with is <<40>>40."
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "Synthesis Agent (Final Round): Upon reviewing all inputs, it's clear that Mary keeps one plant from each ledge after giving away one. Since she has 40 window ledges and plans to keep one plant per ledge, the final number of potted plants Mary will remain with is **40**."
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "Based on the current reasoning, there seems to be a misunderstanding in the Antithesis Agent's response. Mary decides to give away one plant from each ledge, so she will not keep two plants per ledge initially. Therefore, the correct calculation should follow the Thesis Agent's logic:\n\nShe starts with 80 plants (2 plants per ledge * 40 ledges) and receives 18 more, making it 98 plants in total.\nAfter giving away one plant from each ledge, she will keep one plant per ledge: 40 plants remaining.\n\nThus, the final number of potted plants Mary will remain with is **40**."
+    }
+  ],
+  "final_answer": "Mary will remain with **40** potted plants.",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct. Mary will indeed have 40 potted plants remaining after giving away the same number she has on each ledge to friends and family."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct. After the calculation, Mary is expected to have 58 potted plants remaining after giving away 40 of them."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Incorrect",
+      "raw": "Incorrect. Mary's final count after giving away the plants should be 98 (total before giving away) - 40 (plants given away). So, she will remain with **58** potted plants."
+    }
+  ],
+  "final_verdict": "Correct"
+}

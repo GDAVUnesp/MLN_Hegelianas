@@ -1,0 +1,54 @@
+{
+  "question": "Solve step by step and provide only the final number.\n\nQuestion: Mulan has $40. Her father gave her $100. She buys two pairs of jeans at $30 each and a bag for $20. How much money does Mulan have left?",
+  "debate_log": [
+    {
+      "agent": "Thesis Agent",
+      "round": 1,
+      "response": "Mulan starts with $40 and receives $100 from her father, so she has:\n\n$40 + $100 = $140\n\nShe buys two pairs of jeans at $30 each, spending:\n\n2 * $30 = $60 on jeans.\n\nAfter buying the jeans, she has:\n\n$140 - $60 = $80 left.\n\nThen she buys a bag for $20, so her remaining money is:\n\n$80 - $20 = $60\n\nMulan has $60 left."
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 1,
+      "response": "After buying two pairs of jeans at $30 each and a bag for $20, Mulan's expenditure totals to:\n\n$60 (jeans) + $20 (bag) = $80.\n\nSo, the amount of money Mulan has left is:\n\n$140 (initial amount after receiving from father) - $80 (total spent) = $60."
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 1,
+      "response": "Mulan starts with $40 and receives an additional $100 from her father, bringing her total to:\n\n$40 + $100 = $140\n\nShe buys two pairs of jeans at $30 each and a bag for $20. The total cost of these items is:\n\n(2 * $30) + $20 = $60 + $20 = $80\n\nAfter purchasing the jeans and the bag, Mulan has:\n\n$140 - $80 = $60 left.\n\nSo, Mulan has $60 remaining."
+    },
+    {
+      "agent": "Thesis Agent",
+      "round": 2,
+      "response": "Mulan has $60 left."
+    },
+    {
+      "agent": "Antithesis Agent",
+      "round": 2,
+      "response": "The reasoning so far is correct. Here's a slight refinement to make it more concise and clear:\n\nMulan starts with $40 and receives an additional $100 from her father, totaling:\n$40 + $100 = $140\n\nShe buys two pairs of jeans at $30 each and one bag for $20, spending a total of:\n(2 * $30) + $20 = $60 + $20 = $80\n\nTherefore, Mulan has:\n$140 - $80 = $60 left."
+    },
+    {
+      "agent": "Synthesis Agent",
+      "round": 2,
+      "response": "Mulan has $60 remaining."
+    }
+  ],
+  "final_answer": "Mulan has $60 left.",
+  "judges_votes": [
+    {
+      "judge": "Self Judge",
+      "vote": "Correct",
+      "raw": "Correct. The answer provided is correct based on the calculations shown in the gold answer. Mulan indeed has $60 left after her purchases."
+    },
+    {
+      "judge": "Ambient Judge",
+      "vote": "Correct",
+      "raw": "Correct. The final calculation is indeed correct: Mulan starts with $140, spends $80 on jeans and a bag, leaving her with $60."
+    },
+    {
+      "judge": "Rational Judge",
+      "vote": "Correct",
+      "raw": "Correct. The answer provided follows the steps outlined in the gold answer and arrives at the correct final amount of money Mulan has left, which is $60."
+    }
+  ],
+  "final_verdict": "Correct"
+}
